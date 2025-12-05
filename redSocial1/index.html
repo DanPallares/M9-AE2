@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi página</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="nav-perfil">
+        <ul>
+            <li><header>Perfil</header></li>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="index.html">Mi perfil</a></li>
+            <li><a href="index.html">Encontrar conexiones</a></li>
+            <li><a href="index.html" id="cerrar-sesion">Cerrar sesión</a></li>                    
+        </ul>
+    </nav>
+    <section class="principal">
+        <article class="info-personal">
+        <div id="perfil">
+            <img id="foto-perfil" src="img/foto-perfil.jpg" alt="foto-perfil">
+            <h1>Daniel Pallares</h1>
+            <p>Santiago, Chile. <br>Game Designer | Pixel Artist | Coleccionista de videojuegos.</p>
+            <p id="miTexto">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae ducimus voluptas ullam magni at officia eos. Dolorum optio rerum soluta sit cum corporis ipsa. Perferendis, ut blanditiis? Earum, corrupti quisquam!</p>
+            <img src="https://cdn-icons-png.flaticon.com/512/40/40031.png" alt="gear icon" width="15px" aqua>
+            <a href="editar">Editar perfil</a>
+        </div>
+        <div>
+            <h2>Educación</h2>
+            <p>Diseño de videojuegos - Instituto Profesional Arcos <br> 2016-2019 <br>Diplomado de Docencia en Educación Superior - Instituto Profesional Arcos <br> 2024</p>       
+        </div>
+        </article>
+        <!--Se usaron fotos de perfil en blanco solo para optimizazr tiempo en buscar fotos de relación de aspecto 1:1, ya que sin esa relación de aspecto
+        al intentear redondearlas quedan deformes-->
+        <aside class="contactos">
+            <div>
+                <h2 id="numeroSolicitudes"></h2>
+                <ul>
+                    <li class="solicitud" id="solicitud1">
+                        <img src="https://t3.ftcdn.net/jpg/03/58/90/78/360_F_358907879_Vdu96gF4XVhjCZxN2kCG0THTsSQi8IhT.jpg" class="foto-solicitud" alt="walter white">
+                        <p>Walter White</p>
+                        <button class="fa-regular fa-circle-check fa-2xl" style="color: #63E6BE;"></button>
+                        <button class="fa-regular fa-circle-xmark fa-2xl" style="color: #fc6a6a;"></button>                      
+                    </li>
+                    <li class="solicitud" id="solicitud2">
+                        <img src="https://t3.ftcdn.net/jpg/03/58/90/78/360_F_358907879_Vdu96gF4XVhjCZxN2kCG0THTsSQi8IhT.jpg" class="foto-solicitud" alt="barney stinson">
+                        <p>Barney Stinson</p>
+                        <button class="fa-regular fa-circle-check fa-2xl" style="color: #63E6BE;"></button>
+                        <button class="fa-regular fa-circle-xmark fa-2xl" style="color: #fc6a6a;"></button> 
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h2 id="numeroConexiones">Tus conexiones (500+)</h2>
+                <ul>
+                    <li class="conexiones">
+                        <img src="https://t3.ftcdn.net/jpg/03/58/90/78/360_F_358907879_Vdu96gF4XVhjCZxN2kCG0THTsSQi8IhT.jpg" class="foto-contacto" alt="walter white">
+                        <p>Dr. Tommy Oliver</p>
+                    </li>
+                    <li class="conexiones">
+                        <img src="https://t3.ftcdn.net/jpg/03/58/90/78/360_F_358907879_Vdu96gF4XVhjCZxN2kCG0THTsSQi8IhT.jpg" class="foto-contacto" alt="walter white">
+                        <p>Rajesh Koothrappali</p>
+                    </li>
+                    <li class="conexiones">
+                        <img src="https://t3.ftcdn.net/jpg/03/58/90/78/360_F_358907879_Vdu96gF4XVhjCZxN2kCG0THTsSQi8IhT.jpg" class="foto-contacto" alt="walter white">
+                        <p>Ted Mosby</p>
+                    </li>
+                    <li class="conexiones">
+                        <img src="https://t3.ftcdn.net/jpg/03/58/90/78/360_F_358907879_Vdu96gF4XVhjCZxN2kCG0THTsSQi8IhT.jpg" class="foto-contacto" alt="walter white">
+                        <p>Michael Scott</p>
+                    </li>
+                    <li class="conexiones">
+                        <img src="https://t3.ftcdn.net/jpg/03/58/90/78/360_F_358907879_Vdu96gF4XVhjCZxN2kCG0THTsSQi8IhT.jpg" class="foto-contacto" alt="walter white">
+                        <p>Robin Sparkles</p>
+                    </li>
+                    <li class="conexiones">
+                        <img src="https://t3.ftcdn.net/jpg/03/58/90/78/360_F_358907879_Vdu96gF4XVhjCZxN2kCG0THTsSQi8IhT.jpg" class="foto-contacto" alt="walter white">
+                        <p>Dr. Sheldon Cooper</p>
+                    </li>
+                </ul>
+            </div>
+        </aside>
+    </section>
+
+
+
+
+
+ 
+
+    <script src="https://kit.fontawesome.com/2f95e19113.js" crossorigin="anonymous"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+body {
+    background-color: rgb(77, 5, 145);
+    text-align: center;
+}
+
+header {
+    color: white;
+    font-size: 200px;
+    font-family: "Bitcount Prop Double", system ui;
+    margin-top: 20px;
+}
+
+#mas {
+    background-color: rgb(255, 180, 40);
+    height: 250px;
+    width: 250px;
+    border-radius: 250px;
+    justify-content: center;
+    font-size: 180px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+    color: rgb(0, 17, 255);
+}
+
+#nombre {
+    color: white;
+    font-size: 30px;
+    font-family: "Bitcount Prop Double", system ui;
+    margin-top: 20px;
+}
+
+#puntaje, #vidas {
+    color: white;
+    font-size: 30px;
+    font-family: "Bitcount Prop Double", system ui;
+    margin-top: 20px;
+}
+

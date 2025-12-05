@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+    <!-- bootstrap 5.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <!-- css -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <title>Document</title>
+</head>
+<body>
+        <!-- Barra de navegación -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Ciberseguridad</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText"
+                aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarText">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="comunes.html">Amenazas Comunes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="consejos.html">Consejos de Seguridad</a>
+                    </li>
+                </ul>
+                <button class="btn btn-success me-2 botonTest" type="button" data-bs-toggle="modal" data-bs-target="#modalTest">Toma el Test</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Hero -->
+    <section class="hero-bg text-white text-center py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <h1 class="display-4 mb-3"><strong>Consejos de Ciberseguridad</strong>
+                    </h1>
+                    <p class="lead mb-4"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="main-bg">
+        <section class="container p-4">
+                <div class="text-center p-4 mb-4">
+                    <h2>Buenas Prácticas para Protegerse en Línea</h2>
+                </div>
+            <div class="row">
+                <div class="col-4">
+                    <div class="list-group border border-dark" id="list-tab" role="tablist">
+                    <a class="list-group-item list-group-item-action active" id="list-home-list" data-bs-toggle="list" href="#list-password" role="tab" aria-controls="list-home">1.  Protege tus contraseñas:</a>
+                    <a class="list-group-item list-group-item-action" id="list-profile-list" data-bs-toggle="list" href="#list-software" role="tab" aria-controls="list-profile">2. Mantén tu software actualizado:</a>
+                    <a class="list-group-item list-group-item-action" id="list-messages-list" data-bs-toggle="list" href="#list-phishing" role="tab" aria-controls="list-messages">3. Ten cuidado con el phishing y el correo electrónico:</a>
+                    <a class="list-group-item list-group-item-action" id="list-settings-list" data-bs-toggle="list" href="#list-firewall" role="tab" aria-controls="list-settings">4. Utiliza un antivirus y un firewall:</a>
+                    <a class="list-group-item list-group-item-action" id="list-settings-list" data-bs-toggle="list" href="#list-redes" role="tab" aria-controls="list-settings">5. Utiliza redes seguras:</a>
+                    <a class="list-group-item list-group-item-action" id="list-settings-list" data-bs-toggle="list" href="#list-descargas" role="tab" aria-controls="list-settings">6. Ten precaución con las descargas:</a>
+                    </div>
+                </div>
+                <div class="col-8 bg-light">
+                    <div class="tab-content border border-dark rounded-3 pt-3"  id="nav-tabContent">
+                    <div class="tab-pane fade show active" id="list-password" role="tabpanel" aria-labelledby="list-home-list">
+                            <ol><strong>Crea contraseñas robustas, difíciles de adivinar y diferentes para cada cuenta: </strong><br> 
+                            Una contraseña robusta debe ser lo suficientemente compleja para evitar que alguien la adivine fácilmente o que pueda ser descifrada por programas automatizados (como ataques de fuerza bruta). Las características recomendadas incluyen:
+                            <br>- Al menos 12 caracteres y combinar letras mayúsculas y minúsculas, números y símbolos. <br>- Evitar palabras del diccionario o combinaciones comunes como “123456” o “password”.
+                            <br>- Además, es importante que cada cuenta tenga una contraseña única. <br> Usar la misma contraseña en múltiples sitios pone en riesgo todas tus cuentas si una de ellas se ve comprometida.</ol>
+                            <ol> <strong>Considera usar un administrador de contraseñas para almacenarlas de forma segura.</strong><br>
+                            Recordar muchas contraseñas complejas puede ser muy difícil. Para facilitar esto, puedes usar un administrador de contraseñas, que es una herramienta segura que guarda y organiza todas tus contraseñas en una bóveda cifrada.
+                            Estos programas pueden:
+                            <br>- Generar contraseñas fuertes automáticamente.
+                            <br>- Rellenar formularios de inicio de sesión por ti.
+                            <br>- Alertarte si una de tus contraseñas aparece en una filtración de datos.
+                            <br>Ejemplos populares: Bitwarden, 1Password, LastPass, KeePass, entre otros.  </ol>
+                            <ol><strong>No uses información personal fácilmente accesible como fechas de nacimiento o nombres de mascotas. </strong>
+                            Las contraseñas que contienen datos personales como tu nombre, fecha de nacimiento, nombre de tu mascota o lugar de residencia son muy débiles. Este tipo de información puede obtenerse fácilmente a través de redes sociales o búsquedas en línea.
+                            Un atacante que te conoce (o que busca información sobre ti) podría probar con estos datos primero.
+                            <br>Evita también combinaciones como: <br>- “Juan1985”<br>- “Sofi123”<br>- “Chile2024”</ol> 
+                            <ol><strong>Cambia tus contraseñas regularmente. </strong><br>Aunque ya uses contraseñas fuertes, cambiarlas periódicamente es una buena práctica para minimizar riesgos, especialmente si sospechas que una cuenta fue comprometida o si hubo una filtración de datos en algún servicio que usas.
+                            <br>Consejos:<br>- No uses versiones muy parecidas de tu contraseña anterior. <br>- Considera activar la autenticación en dos pasos (2FA) para agregar una capa extra de seguridad.</ol>
+                    </div>
+                    <div class="tab-pane fade" id="list-software" role="tabpanel" aria-labelledby="list-profile-list">
+                        <ol><strong>Asegúrate de que tu sistema operativo, navegadores y aplicaciones estén siempre actualizados con los últimos parches de seguridad.</strong><br>
+                            Los desarrolladores de sistemas operativos (como Windows, macOS, Linux), navegadores (como Chrome, Firefox, Edge) y aplicaciones (como Zoom, WhatsApp, Office, etc.) lanzan constantemente actualizaciones que corrigen vulnerabilidades de seguridad. Estas vulnerabilidades pueden ser aprovechadas por ciberatacantes para acceder a tus datos, instalar malware o controlar tu equipo sin que te des cuenta.
+                            <br><br>Mantener tu software actualizado significa: <br>- Protegerte contra nuevas amenazas. <br>- Mejorar la estabilidad del sistema y el rendimiento. <br>- Asegurarte de que tus dispositivos funcionen correctamente con los últimos estándares de seguridad.
+                        </ol>
+                        <ol><strong>Habilita las actualizaciones automáticas cuando sea posible.</strong>
+                        Una de las mejores maneras de asegurarte de que todo tu software esté protegido es activar las actualizaciones automáticas. Esto te evita tener que preocuparte por revisar manualmente si hay nuevas versiones disponibles.
+                        <br><br>Ventajas: <br>- Recibes los parches de seguridad apenas se publican. <br>- Reduces la probabilidad de que olvides actualizar una aplicación importante.
+                        <br>- Te aseguras de que incluso programas que usas poco estén protegidos. <br><br>Puedes habilitar esta opción en: <br>- Sistema operativo: Windows Update, actualizaciones automáticas de macOS, etc.
+                        <br>- Aplicaciones móviles: Desde los ajustes de Google Play o App Store.
+                        <br>Navegadores y programas de escritorio: La mayoría tienen una opción para actualizarse automáticamente o al menos recordártelo.</ol>
+                    </div>
+                    <div class="tab-pane fade" id="list-phishing" role="tabpanel" aria-labelledby="list-messages-list">
+                        <ol><strong>No hagas clic en enlaces sospechosos ni abras archivos adjuntos de remitentes desconocidos.</strong> <br>
+                        Los enlaces y archivos adjuntos son una de las vías más comunes por las que los atacantes distribuyen virus, ransomware o intentan robar tu información.
+                        Si recibes un correo, mensaje o notificación con un enlace que no esperabas o de alguien que no conoces, es mejor no hacer clic ni abrir nada hasta estar completamente seguro de su legitimidad.
+                        Incluso si el mensaje parece venir de una empresa conocida (como tu banco o una red social), podría tratarse de un correo falso (phishing). <br><br>Un solo clic puede: <br>Llevarte a un sitio falso que roba tus datos. <br>Instalar software malicioso sin que lo notes.<br></ol>
+                        <ol><strong>Verifica la dirección del remitente y busca señales de phishing, como errores ortográficos o gramaticales.</strong><br>
+                        El phishing es una técnica en la que los atacantes se hacen pasar por empresas, instituciones o contactos de confianza para robar información personal o financiera. <br>
+                        <br>Errores de ortografía y redacción extraña: <br>Muchos mensajes falsos tienen frases mal construidas, faltas de ortografía o traducciones incorrectas.
+                        <br>Tono urgente o amenazante: <br>Mensajes que dicen "tu cuenta será suspendida", "responde en 24 horas" o "haz clic aquí inmediatamente" buscan asustarte para que actúes rápido sin pensar.</ol> 
+                        <ol><strong>¡¡¡No compartas tus datos personales!!!</strong><br>
+                        Nunca compartas información sensible como tu número de identificación, contraseñas, datos bancarios, dirección, o respuestas a preguntas de seguridad por correo electrónico, redes sociales o mensajes de texto.
+                        Las instituciones legítimas nunca te pedirán esta información por estos medios. <br><br>
+                        Compartir datos personales con personas o sitios no verificados puede llevar a:
+                        <br>Robo de identidad. <br>Fraudes financieros. <br>Pérdida de acceso a tus cuentas.</ol>
+                    </div>
+                    <div class="tab-pane fade" id="list-firewall" role="tabpanel" aria-labelledby="list-settings-list">
+                        <ol><strong>Instala un software antivirus y antimalware confiable y mantenlo actualizado. </strong><br>Un antivirus es una herramienta fundamental para detectar, bloquear y eliminar amenazas como virus, troyanos, spyware, ransomware y otros tipos de malware (software malicioso). 
+                            Un buen antivirus actualizado puede actuar como una primera línea de defensa cuando navegas por internet, descargas archivos o conectas dispositivos externos.</ol>
+                        <ol><strong>Configura un firewall para proteger tu red doméstica o empresarial.</strong><br>
+                        Un firewall (cortafuegos) actúa como una barrera de seguridad entre tu red (doméstica o empresarial) y el resto de internet. Controla el tráfico de entrada y salida para bloquear conexiones no autorizadas o sospechosas. <br>
+                        <br>Existen dos tipos principales: <br>Firewall de software: Integrado en el sistema operativo (por ejemplo, el Firewall de Windows) o como parte del antivirus. <br>
+                        Firewall de hardware: Dispositivo físico que se instala entre tu red e internet (más común en empresas, pero algunos routers domésticos avanzados también lo incluyen). </ol>
+                    </div>
+                    <div class="tab-pane fade" id="list-redes" role="tabpanel" aria-labelledby="list-settings-list">
+                        <ol><strong>Evita las redes Wi-Fi públicas para transacciones financieras o acceso a información sensible.</strong><br>
+                        Las redes Wi-Fi públicas, como las que encuentras en cafeterías, aeropuertos, hoteles o plazas, no son seguras. Muchas veces no están cifradas o usan contraseñas compartidas, lo que significa que cualquier persona conectada a la misma red podría interceptar tus datos.
+                        <br><br>¿Qué tipo de riesgos existen?
+                        <br>Robo de contraseñas mientras inicias sesión en tu correo, banca en línea o redes sociales.
+                        <br>Ataques de intermediario (Man-in-the-Middle): donde un atacante se posiciona entre tu dispositivo y el servidor para espiar o manipular la información que envías y recibes.
+                        <br>Falsos puntos de acceso: redes que parecen legítimas pero están creadas por atacantes (por ejemplo, una red llamada “WiFi_Aeropuerto_Gratis” que en realidad es un señuelo). </ol>
+                        <ol><strong>Si necesitas usar una red pública, considera usar una VPN para cifrar tus datos.</strong><br>
+                        Una VPN (Red Privada Virtual) crea un túnel seguro y cifrado entre tu dispositivo e internet. Esto significa que aunque estés usando una red Wi-Fi pública, tus datos estarán protegidos contra espionaje o robo.
+                        <br><br>Ventajas de usar una VPN:
+                        <br>Cifra toda tu actividad en línea, protegiéndola de atacantes que estén en la misma red.
+                        <br>Oculta tu dirección IP y ubicación real.
+                        <br>Puede ayudarte a evitar bloqueos geográficos y restricciones de contenido.
+                        <br><br>Consejos para elegir una VPN:
+                        <br>Usa un proveedor de confianza (como NordVPN, ExpressVPN, Proton VPN, Mullvad, entre otros).
+                        <br>Evita las VPN “gratuitas” que puedan vender tus datos o no ofrecer un cifrado real.
+                        <br>Activa la VPN antes de conectarte a una red pública. </ol>
+                    </div>
+                    <div class="tab-pane fade" id="list-descargas" role="tabpanel" aria-labelledby="list-settings-list">
+                        <ol><strong>Descarga software solo de fuentes confiables.</strong>
+                        Descargar programas desde sitios no oficiales o enlaces compartidos por terceros (en redes sociales, foros o mensajes) puede ser muy riesgoso. Muchos archivos disponibles en sitios poco confiables incluyen malware oculto, como spyware, troyanos o incluso ransomware.
+                        <br><br>¿Qué se considera una fuente confiable?
+                        <br>Sitios web oficiales del desarrollador (por ejemplo, adobe.com, microsoft.com).
+                        <br>Tiendas de aplicaciones reconocidas como Google Play, App Store, Microsoft Store.
+                        <br>Plataformas autorizadas como Steam, Epic Games Store, o GitHub oficial del desarrollador.
+                        <br><br>Evita:
+                        <br>Páginas que ofrecen “cracks”, “keygens” o software pirateado.
+                        <br>Sitios con muchos anuncios engañosos o botones de descarga falsos.
+                        <br>Programas enviados por correo o por mensajería sin haberlos solicitado.</ol>
+                        <ol><strong>Escanea los archivos descargados con un antivirus antes de abrirlos.</strong><br>
+                        Incluso si descargas desde una fuente aparentemente segura, es buena práctica analizar todos los archivos con un antivirus antes de ejecutarlos, especialmente si son:
+                        <br><br>Archivos ejecutables (.exe, .msi, .bat, etc.).
+                        <br>Archivos comprimidos (.zip, .rar).
+                        <br>Documentos con macros (.docm, .xlsm).
+                        <br><br>Los antivirus modernos pueden escanear automáticamente los archivos al descargarlos o al hacer clic en ellos, pero también puedes hacerlo manualmente si tienes dudas.
+                        <br><br>Cómo hacerlo:
+                        <br>Haz clic derecho sobre el archivo y selecciona la opción “Escanear con [nombre del antivirus]”.
+                        <br>Espera el resultado antes de abrir el archivo.</ol>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- <section>
+            <div class="container">
+                <div class="text-center pb-4">
+                    <h2>Test de seguridad</h2>
+                </div>
+                <div>
+                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                    BOTON MODAL
+                    </button>
+                </div>
+                
+            </div>
+        </section> -->
+        <section>
+            <div class="container bg-light col-8">
+                <div class="text-center p-5">
+                    <h2>Formulario de contacto</h2>
+                </div>
+                <form>
+                    <div class="mb-3">
+                        <label for="exampleFormControlInput1" class="form-label">Ingresa tu nombre:  </label>
+                        <input type="text" class="form-control border-dark" id="nombre" placeholder="Tu nombre y apellido">
+                    </div>
+                    <div class="mb-3">
+                        <label for="exampleFormControlInput1" class="form-label">Correo electrónico: </label>
+                        <input type="email" class="form-control border-dark" id="correo" placeholder="tucorreo@ejemplo.com">
+                    </div>
+                    <div class="mb-3">
+                        <label for="exampleFormControlTextarea1" class="form-label">Escríbenos: </label>
+                        <textarea class="form-control border-dark" id="caja_texto" rows="3"></textarea>
+                    </div>
+                    <button type="submit" id="boton_contactar" class="btn btn-primary mb-4">Contactar</button>
+                </form>
+            </div>
+
+        </section>
+    </main>
+
+
+
+
+
+        <!-- Modal -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+        <div class="modal-header">
+            <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+            ...
+        </div>
+        <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="button" class="btn btn-primary">Save changes</button>
+        </div>
+        </div>
+    </div>
+    </div>
+
+
+
+    <!-- FontAwesome -->
+    <script src="https://kit.fontawesome.com/f8e1b20c3d.js" crossorigin="anonymous"></script>
+    <!-- Bootstrap 5.3 -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js" integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK" crossorigin="anonymous"></script>
+    <!-- JQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.slim.js" integrity="sha256-UgvvN8vBkgO0luPSUl2s8TIlOSYRoGFAX4jlCIm9Adc=" crossorigin="anonymous"></script>
+    <!-- Script JavaScript -->
+    <script src="assets/js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+Pregunta 1: 
+
+¿Cómo influyó el scope de las variables en el diseño de tu función?
+
+-Llamando a variabels que declaré con un valor inicial especifico, pude comparar y generar condiciones
+que funcionaran en base a esas comparaciones, por ejemplo si la variable "contador" llegaba a 10, se 
+aumenta 1 "vidas" y a "contador" se le asigna nuevamente su valor inicial 0. 
+
+Pregunta 2: 
+
+¿Cuál fue el operador más útil y por qué?
+
+-En general fueron los operadores de comparación de valores (=, >=, <=, etc). Ya que como mencionaba 
+respuesta anterior, esto me permitió condicionar y ejecutar las reglas que pensé para el juego. 
+
+Pregunta 3:
+
+¿En qué parte del código implementaste una validación para manejar un caso límite?
+
+-Practicamente cada modificación de las variables tiene considerados casos límites, pero por ejemplo
+en el mismo punto de sumar puntaje, se tiene condicionado de que si la variable vidas es igual a 0, o sea, que 
+el jugador aún sigue "vivo" se pueda ejecutar un "listener" a un evento de click sobre el botón que hay en 
+pantalla, si todo eso se cumple, solo así se sumará 1 a la variable de "puntaje" y "contador", y si "contador"
+llega a un valor mayor que 9, se sumará 1 a "vidas" y "contador" será reiniciado a 0, evitando que luego
+de pasar el 9 se sume una vida en cada click sobre el botón.  
+

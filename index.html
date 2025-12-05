@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Portafolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<!-- Navbar  -->
+    <nav class="navbar sticky-top navbar-expand-lg bg-body-secondary" data-bs-theme="dark">
+        <div class="container-fluid">
+        <a class="navbar-brand" href="#">Portafolio profesional</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+            <li class="nav-item">
+                <a class="nav-link" aria-current="page" href="#">Sobre mí</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#habilidades-container">Habilidades</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#proyectos">Proyectos</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#contacto">Contacto</a>
+                </li>
+            </ul>
+            </div>
+        </div>
+    </nav>
+    <header class="text-center text-light py-5 bg-dark p-2" style="--bs-bg-opacity: .9;" id="sobre-mi">
+        <img src="assets/img/foto-perfil.jpg" alt="Foto personal" class="foto-perfil mb-3" id="foto-perfil">
+        <h1>Daniel Pallares</h1>
+        <p class="lead">Desarrollador en formación | Game Designer | Creativo</p>
+    </header>
+
+<!-- Descripción personal -->
+    <section class="container py-5 text-light">
+        <h2>Sobre mí</h2>
+        <p class="fs-3">Soy alguien que siempre ha estado interesado en la tecnología en diversas áreas. Soy títulado de la carrera de Diseño de videojuegos, 
+            fui docente de la misma carrera por 3 años, además de haber trabajado 1 año en educación escolar básica. <br>Actualmente me estoy formando en desarrollo web,
+            buscando desarrollar nuevas habilidades en busca de potenciar mi perfil profesional y abrir nuevas oportunidades laborales en el ámbito de las tecnologías.
+        </p>
+    </section>
+
+<!-- Lista de habilidades desarrolladas -->
+    <section class="container py-5" id="habilidades-container">
+        <h2 class="text-center mb-4 text-light">Habilidades</h2>
+        <div class="row text-center mt-5" id="habilidades-logos">
+            <div class="col-2 mb-4">
+            <i class="bi bi-filetype-html display-4 text-danger"></i>
+            <p class="mt-2 text-light">HTML</p>
+            </div>
+            <div class="col-2 mb-4">
+            <i class="bi bi-filetype-css display-4 text-primary"></i>
+            <p class="mt-2 text-light">CSS</p>
+            </div>
+            <div class="col-2 mb-4">
+            <i class="bi bi-filetype-js display-4 text-warning"></i>
+            <p class="mt-2 text-light">JavaScript</p>
+            </div>
+            <div class="col-2 mb-4">
+            <i class="bi bi-bootstrap-fill display-4 text-purple"></i>
+            <p class="mt-2 text-light">Bootstrap</p>
+            </div>
+            <div class="col-2 mb-4">
+            <i class="bi bi-github display-4"></i>
+            <p class="mt-2 text-light">GitHub</p>
+            </div>
+            <div class="col-2 mb-4">
+            <i class="bi bi-terminal display-4 text-dark"></i>
+            <p class="mt-2 text-light">Terminal</p>
+            </div>
+        </div>
+    </section>
+
+<!-- Seccion de proyectos desarrollados -->
+    <section class="container py-5 text-light" id="proyectos">
+        <h2>Algunos de mis proyectos</h2>
+        <div class="row" id="proyectos">
+                <div class="galeria justify-content-center mt-4 d-flex flex-wrap gap-4">
+                    <div class="card" style="width: 18rem;">
+                        <img src="assets/img/red-social.jpg" id="img1" class="card-img-top" alt="M2-AE5">
+                        <div class="card-body">
+                            <h5 class="card-title">Maqueta red social</h5>
+                            <p class="card-text">Simula la interacción entre lista de contactos y solicitudes de contactos en una red social.</p>
+                            <a href="redSocial1/index.html" target="blank" class="btn btn-primary">Ver proyecto</a>
+                        </div>
+                    </div>
+                    <div class="card" style="width: 18rem;">
+                        <img src="assets/img/redSocial2 .jpg" id="img1" class="card-img-top" alt="M4-AE3">
+                        <div class="card-body">
+                            <h5 class="card-title">Maqueta red social 2</h5>
+                            <p class="card-text">Segunda maqueta de red social que implementa un sistema de conteo de "likes" e hipervínculos insertados en posts.</p>
+                            <a href="redSocial2/index.html" target="blank" class="btn btn-primary">Ver proyecto</a>
+                        </div>
+                    </div>
+                    <div class="card" style="width: 18rem;">
+                        <img src="assets/img/fitlife.jpg" id="img1" class="card-img-top" alt="M2-AE4">
+                        <div class="card-body">
+                            <h5 class="card-title">Maqueta web FitLife</h5>
+                            <p class="card-text">Maqueta de web sobre App de ejercicios, en la que se aplica estructura de elementos HTML, navbar y vínculos a redes sociales.</p>
+                            <a href="fitLife/index.html.html" target="blank" class="btn btn-primary">Ver proyecto</a>
+                        </div>
+                    </div>  
+                    <div class="card" style="width: 18rem;">
+                        <img src="assets/img/ciberSeguridad.jpg" id="img1" class="card-img-top" alt="M2-mod">
+                        <div class="card-body">
+                            <h5 class="card-title">Web de Ciberseguridad</h5>
+                            <p class="card-text">Simula una web de educativa sobre Ciberseguridad en la cual se implementaron cosas como una navbar funcional, que lleva a distintas partes del sitio web, carrusel y modal para las imágenes, tarjetas desplegables y más.</p>
+                            <a href="ciberSeguridad/index.html" class="btn btn-primary">Ver proyecto</a>
+                        </div>
+                    </div>
+                    <div class="card" style="width: 18rem;">
+                        <img src="assets/img/clickSmasher.jpg" id="img1" class="card-img-top" alt="M3-AE2">
+                        <div class="card-body">
+                            <h5 class="card-title">Mini juego Click Smasher</h5>
+                            <p class="card-text">Mini juego estilo arcade del tipo "Button Smasher". Hay 3 vidas que se descuentan 1 cada cierto tiempo, pero cada 10 puntos que se obtienen dando click al botón, se suma una nueva vida, por lo que la idea es sobrevivir.</p>
+                            <a href="clickSmasher/index.html" target="blank" class="btn btn-primary">Ver proyecto</a>
+                        </div>
+                    </div>
+                    <div class="card" style="width: 18rem;">
+                        <img src="assets/img/gestorTareas.jpg" id="img1" class="card-img-top" alt="M3-port">
+                        <div class="card-body">
+                            <h5 class="card-title">Gestor de tareas</h5>
+                            <p class="card-text">Aplicación que permite registrar tareas, marcandolas con fecha y hora de creación y asignandoles un ID, pudiendo eliminarlas seleccionandolas por su ID previamente asignado.</p>
+                            <a href="gestorTareas/index.html" target="blank" class="btn btn-primary">Ver proyecto</a>
+                        </div>
+                    </div>            
+                    <div class="card" style="width: 18rem;">
+                        <img src="assets/img/suggipon.jpg" id="img1" class="card-img-top" alt="Suggipon">
+                        <div class="card-body">
+                            <h5 class="card-title">Videojuego para Game Boy Color</h5>
+                            <p class="card-text">Demo de videojuego desarrollado para Game Boy Color con el motor GB Studio. Puede ser jugado en navegador tanto de PC como móviles o descargado para usarse con un emulador o consola con la ayuda de un cartucho flash.</p>
+                            <a href="https://elretrodan.itch.io/suggipon-game-1st-demo" target="blank" class="btn btn-primary">Ver proyecto</a>
+                        </div>
+                    </div>           
+                </div>
+        <!-- Tarjetas de proyectos generadas con jQuery -->
+        </div>
+        <!-- Modal -->
+        <div id="modal" class="modal">
+            <span id="cerrar" class="cerrar mt-3">&times;</span>
+            <img id="imagen-grande" src="" alt="Imagen grande">
+            <div class="botones">
+                <button class="btn btn-primary" id="anterior">Anterior</button>
+                <button class="btn btn-primary" id="siguiente">Siguiente</button>
+            </div>
+        </div>
+
+    </section>
+
+    <footer class="text-center py-4 bg-dark text-light" id="contacto">
+        <h2>Contacto</h2> 
+        <p>danpallares.dvj@gmail.com 
+        <a href="https://www.linkedin.com/in/daniel-pallares-5289a418a/" target="_blank">LinkedIn</a>  
+        <a href="https://github.com/DanPallares" target="_blank">GitHub</a></p>
+        
+        <p>&copy; <span id="año-actual"></span> - Daniel Pallares </p>
+        
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
+
+
+<!-- Ideas: 
+
+Expandir La parte inicial con la foto de perfil y la descripción, hacer que destaque más.
+
+Agregar cards al carrusel, dentro de las que esté el screenshot, una descripción y un enlace a la app en su defecto, dejar los screenshots
+como vista previa y agrandar el modal y verlos individualmente. 
+
+Además, en el footer, agregar github, linkedin y correo. (en ese caso, evaluar si se quita en formulario de contacto. ) -->

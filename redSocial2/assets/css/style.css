@@ -1,0 +1,121 @@
+body {
+    font-family: "Open-sans", sans-serif;
+    background-color: white;
+}
+
+.nav-perfil header {
+    font-size: 50px;
+    font-weight: 400;
+    color: aliceblue;
+    text-align: left;
+    margin: 15px;
+    margin-right: 400px;
+    text-align: center;
+    background-color: rgb(56, 56, 56);
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+.pre-principal {
+    display: flex;
+}
+
+.espacio {
+    padding: 0px 40px 0px 40px;
+    margin-left: 40px;
+    width: 210px;
+}
+
+.ultimas-publicaciones {
+    margin-left: 40px;
+    width: 400px;
+    color: rgb(31, 31, 31);
+    font-size: 2rem;
+}
+
+.principal {
+    display: flex;
+}
+
+#perfil {
+    padding: 40px 40px 40px 40px;
+    margin-left: 40px;
+    margin-top: 15px;
+    width: 210px;
+    background-color: white;
+    border-radius: 15px;
+    color: rgb(31, 31, 31);
+    box-shadow: rgb(133, 133, 133) 0px 0px 10px;
+}
+
+.info-personal #perfil {
+    background: linear-gradient(#00bcd4 140px, white 140px);
+}
+
+#perfil h2{
+    font-size: 2rem;
+    text-align: center;
+}
+
+#perfil button{
+    font-size: 2rem;
+    display: block;
+    margin: auto;
+    border-radius: 10px;
+    background-color: #018da0;
+    color: whitesmoke;
+}
+
+#foto-perfil {
+    width: 200px;
+    border-radius: 200px;
+    border: 5px solid white;
+}
+
+.publicaciones {
+    padding: 20px 40px 20px 40px;
+    margin-left: 40px;
+    margin-top: 15px;
+    width: 700px;
+    height: fit-content;
+    background-color: white;
+    border-radius: 15px;
+    color: rgb(31, 31, 31);
+    box-shadow: rgb(133, 133, 133) 0px 0px 10px;
+}
+
+.fila {
+    display: flex;
+    align-items: center;
+}
+
+.publicaciones span {
+    vertical-align: auto;
+    margin-left: 10px;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.foto-contacto {
+    width: 50px;
+    border-radius: 50px;
+    border: 1px solid rgb(46, 46, 46);
+}
+
+.conteo-likes {
+    margin-left: auto;
+    font-size: 1.5rem;
+}
+
+.publicaciones button {
+    font-size: 2rem;
+    margin-left: 10px;
+    color: #ffffff;
+    border-color: #00bcd4;
+    background-color: #018da0;
+    border-radius: 10px;
+}
+
+.post {
+    font-size: 1.5rem;
+}

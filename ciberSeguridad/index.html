@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <title>Ciberseguridad</title>
+</head>
+
+<body>
+
+    <!-- Barra de navegación -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Ciberseguridad</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText"
+                aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarText">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="comunes.html">Amenazas Comunes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="consejos.html">Consejos de Seguridad</a>
+                    </li>
+                </ul>
+                <button class="btn btn-success me-2 botonTest" type="button" data-bs-toggle="modal" data-bs-target="#modalTest">Toma el Test</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Hero -->
+    <section class="hero-bg text-white text-center py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <h1 class="display-4 mb-3"><strong>La Ciberseguridad es más importante de lo que piensas</strong>
+                    </h1>
+                    <p class="lead mb-4">Somos tu guía fácil a la ciberseguridad</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Párrafo informativo -->
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="mb-4">Introducción a la ciberseguridad</h2>
+                    <p class="lead">
+                        En un mundo cada vez más conectado, la ciberseguridad se ha convertido en un pilar
+                        fundamental para nuestra vida digital. Se trata del conjunto de prácticas y tecnologías
+                        diseñadas para proteger nuestros sistemas informáticos, redes y datos de ataques maliciosos
+                        y accesos no autorizados. Desde nuestra información personal y financiera hasta la
+                        infraestructura crítica de los países, la ciberseguridad busca resguardar la integridad,
+                        confidencialidad y disponibilidad de la información. Entender sus conceptos básicos es el
+                        primer paso para navegar por internet de forma más segura, protegiéndonos de amenazas
+                        como el robo de identidad, el fraude y la pérdida de datos.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Invitación a secciones con tarjetas -->
+
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center g-5">
+
+                <!-- Amenazas Comunes -->
+                <div class="col-md-4 col-lg-5 mb-4">
+                    <div class="card h-100 text-center">
+                        <img src="assets/img/amenazas.webp" class="card-img-top img-fluid"
+                            alt="Un hacker con muchas pantallas frente a el">
+                        <div class="card-body">
+                            <h5 class="card-title">Amenazas Comunes</h5>
+                            <p class="card-text">Aprende cómo mantener tu información personal segura frente a las
+                                amenazas
+                                más comunes en línea.</p>
+                            <a href="comunes.html" class="btn btn-primary">Ir a sección</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Consejos de Seguridad -->
+                <div class="col-md-4 col-lg-5 mb-4">
+                    <div class="card h-100 text-center">
+                        <img src="assets/img/consejos.webp" class="card-img-top img-fluid"
+                            alt="Dos compañeros de trabajo revisando un computador">
+                        <div class="card-body">
+                            <h5 class="card-title">Consejos de Seguridad</h5>
+                            <p class="card-text">Lista de buenas prácticas para mantenerte protegido en línea.</p>
+                            <a href="consejos.html" class="btn btn-primary">Ir a sección</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Llamado al test de conocimientos -->
+
+    <section class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-12 col-lg-10">
+                <div class="card shadow-lg">
+                    <div class="card-img-top bg-light d-flex justify-content-center align-items-center"
+                        style="height: 400px; overflow: hidden; position: relative;">
+                        <img src="assets/img/test.webp" alt="Detalle de manos tecleando en un laptop" class="img-fluid"
+                            style="width: 100%; height: auto;">
+                    </div>
+
+                    <div class="card-body text-center">
+                        <h3 class="card-title mb-3">¿Crees que sabes lo suficiente sobre ciberseguridad?</h3>
+                        <p class="card-text mb-4">
+                            Prueba tus conocimientos en ciberseguridad con el siguiente test, haz click en el botón y
+                            demuestra lo que sabes.
+                        </p>
+                        <a href="#test" class="btn btn-primary btn-lg fw-bold px-4 py-2 fs-2 botonTest" data-bs-toggle="modal" data-bs-target="#modalTest">
+                            ¡Tomar el Test!
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seccion de modal con Test -->
+
+    <div class="modal fade" id="modalTest" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+        aria-labelledby="staticBackdropLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-scrollable modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-6" id="staticBackdropLabel">Test de Ciberseguridad: Aplicando lo aprendido</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="col-md-12 mb-3">
+                        <div class="card">
+                            <div class="card-body">
+                                <h6 class="card-title"><strong>Pregunta 1: </strong>Indique cual, de los siguientes ejemplos, corresponde a una contraseña robusta y recomendable de utilizar:</h6>
+                                <p class="card-text">
+                                    <ul style="list-style: lower-alpha;">
+                                        <li>
+                                            <input type="radio" name="pregunta1" id="pregunta1-a" value="0">
+                                            <label for="pregunta1-a">12345678</label>
+                                        </li>
+                                        <li>
+                                            <input type="radio" name="pregunta1" id="pregunta1-b" value="1">
+                                            <label for="pregunta1-b">Eif(oXIe&gz7=CH~</label>
+                                        </li>
+                                        <li>
+                                            <input type="radio" name="pregunta1" id="pregunta1-c" value="0">
+                                            <label for="pregunta1-c">password</label>
+                                        </li>
+                                        <li>
+                                            <input type="radio" name="pregunta1" id="pregunta1-d" value="0">
+                                            <label for="pregunta1-d">abcd1234</label>
+                                        </li>
+                                    </ul>
+                                </p>
+                                <div id="respuesta1Correcta" class="alert alert-success" style="display: none;">
+                                    <h6 class="alert-heading mb-2">Respuesta Correcta</h6>
+                                    <p class="mb-1">La respuesta correcta es:</p>
+                                    <p class="mb-1">b) <i>Eif(oXIe&gz7=CH~</i></p>
+                                    <p class="mb-1">Es una contraseña que posee más de 12 caracteres, y combina diferentes tipos de caracteres (mayúsculas, minúsculas, números y caracteres especiales)</p>
+                                </div>
+                                <div id="respuesta1Error" class="alert alert-danger" style="display: none;">
+                                    <h6 class="alert-heading mb-2">Respuesta Incorrecta</h6>
+                                    <p class="mb-1">La respuesta correcta es:</p>
+                                    <p class="mb-1">b) <i>Eif(oXIe&gz7=CH~</i></p>
+                                    <p class="mb-1">Es una contraseña que posee más de 12 caracteres, y combina diferentes tipos de caracteres (mayúsculas, minúsculas, números y caracteres especiales)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-12 mb-3">
+                        <div class="card">
+                            <div class="card-body">
+                                <h6 class="card-title"><strong>Pregunta 2: </strong>¿Cúal de las siguientes recomendaciones <strong>NO ES</strong> una buena práctica de protección en línea?</h6>
+                                <p class="card-text">
+                                    <ul style="list-style: lower-alpha;">
+                                        <li>
+                                            <input type="radio" name="pregunta2" id="pregunta2-a" value="0">
+                                            <label for="pregunta2-a">Utilizar un antivirus y un firewall en nuestra conexión a Internet</label>
+                                        </li>
+                                        <li>
+                                            <input type="radio" name="pregunta2" id="pregunta2-b" value="0">
+                                            <label for="pregunta2-b">Mantener siempre nuestro software actualizado</label>
+                                        </li>
+                                        <li>
+                                            <input type="radio" name="pregunta2" id="pregunta2-c" value="0">
+                                            <label for="pregunta2-c">Crear contraseñas que incluyan mayúsculas, minúscula, símbolos especiales y números</label>
+                                        </li>
+                                        <li>
+                                            <input type="radio" name="pregunta2" id="pregunta2-d" value="1">
+                                            <label for="pregunta2-d">Usar redes públicas para realizar operaciones bancarias o acceder a información sensible</label>
+                                        </li>
+                                    </ul>
+                                </p>
+                                <div id="respuesta2Correcta" class="alert alert-success" style="display: none;">
+                                    <h6 class="alert-heading mb-2">Respuesta Correcta</h6>
+                                    <p class="mb-1">La respuesta correcta es:</p>
+                                    <p class="mb-1">d) <i>Usar redes públicas para realizar operaciones bancarias o acceder a información sensible</i></p>
+                                    <p class="mb-1">Siempre es recomendable evitar las redes públicas para acceder a Internet, sobre todo si es para realizar transacciones bancarias o acceder a información sensible. Y si es necesario conectarse a una red pública, es recomendable contar con un servicio de VPN para cifrar nuestra información.</p>
+                                </div>
+                                <div id="respuesta2Error" class="alert alert-danger" style="display: none;">
+                                    <h6 class="alert-heading mb-2">Respuesta Incorrecta</h6>
+                                    <p class="mb-1">La respuesta correcta es:</p>
+                                    <p class="mb-1">d) <i>Usar redes públicas para realizar operaciones bancarias o acceder a información sensible</i></p>
+                                    <p class="mb-1">Siempre es recomendable evitar las redes públicas para acceder a Internet, sobre todo si es para realizar transacciones bancarias o acceder a información sensible. Y si es necesario conectarse a una red pública, es recomendable contar con un servicio de VPN para cifrar nuestra información.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-12 mb-3">
+                        <div class="card">
+                            <div class="card-body">
+                                <h6 class="card-title"><strong>Pregunta 3: Dentro de los distintos tipos de malware, podemos encontrar los siguientes ejemplos:</strong></h6>
+                                <p class="card-text">
+                                    <ul style="list-style: lower-alpha;">
+                                        <li>
+                                            <input type="radio" name="pregunta3" id="pregunta3-a" value="1">
+                                            <label for="pregunta3-a">Virus, Spyware, Gusanos y Ransomware</label>
+                                        </li>
+                                        <li>
+                                            <input type="radio" name="pregunta3" id="pregunta3-b" value="0">
+                                            <label for="pregunta3-b">Troyanos, Spear Phishing, Inyección SQL y Ataques DDoS</label>
+                                        </li>
+                                        <li>
+                                            <input type="radio" name="pregunta3" id="pregunta3-c" value="0">
+                                            <label for="pregunta3-c">Ataques de Denegación de Servicios (DDoS)</label>
+                                        </li>
+                                        <li>
+                                            <input type="radio" name="pregunta3" id="pregunta3-d" value="0">
+                                            <label for="pregunta3-d">Ataques de Fuerza Bruta, Inyección SQL y Hacking de Contraseñas</label>
+                                        </li>
+                                    </ul>
+                                </p>
+                                <div id="respuesta3Correcta" class="alert alert-success" style="display: none;">
+                                    <h6 class="alert-heading mb-2">Respuesta Correcta</h6>
+                                    <p class="mb-1">La respuesta correcta es:</p>
+                                    <p class="mb-1">a) <i>Virus, Spyware, Gusanos y Ransomware</i></p>
+                                    <p class="mb-1">El malware corresponde a software malicioso, dentro de los que encontramos Virus, Spyware, Gusanos y Ransomware</p>
+                                </div>
+                                <div id="respuesta3Error" class="alert alert-danger" style="display: none;">
+                                    <h6 class="alert-heading mb-2">Respuesta Incorrecta</h6>
+                                    <p class="mb-1">La respuesta correcta es:</p>
+                                    <p class="mb-1">a) <i>Virus, Spyware, Gusanos y Ransomware</i></p>
+                                    <p class="mb-1">El malware corresponde a software malicioso, dentro de los que encontramos Virus, Spyware, Gusanos y Ransomware</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-12 mb-3">
+                        <div class="card">
+                            <div class="card-body">
+                                <h6 class="card-title"><strong>Pregunta 4: Al decir "<i>es un ataque que sobrecarga un sistema o una red con tráfico, para que no pueda atender las solicitudes legítimas</i>", nos estamos refiriendo a:</strong></h6>
+                                <p class="card-text">
+                                    <ul style="list-style: lower-alpha;">
+                                        <li>
+                                            <input type="radio" name="pregunta4" id="pregunta4-a" value="0">
+                                            <label for="pregunta4-a">Ataque de Ingeniería Social</label>
+                                        </li>
+                                        <li>
+                                            <input type="radio" name="pregunta4" id="pregunta4-b" value="1">
+                                            <label for="pregunta4-b">Ataque DoS</label>
+                                        </li>
+                                        <li>
+                                            <input type="radio" name="pregunta4" id="pregunta4-c" value="0">
+                                            <label for="pregunta4-c">Whaling</label>
+                                        </li>
+                                        <li>
+                                            <input type="radio" name="pregunta4" id="pregunta4-d" value="0">
+                                            <label for="pregunta4-d">Ransomware</label>
+                                        </li>
+                                    </ul>
+                                </p>
+                                <div id="respuesta4Correcta" class="alert alert-success" style="display: none;">
+                                    <h6 class="alert-heading mb-2">Respuesta Correcta</h6>
+                                    <p class="mb-1">La respuesta correcta es:</p>
+                                    <p class="mb-1">b) <i>Ataque DoS</i></p>
+                                    <p class="mb-1">Los ataques de Denegación de Servicio, son los intentos maliciosos de interrumpir el funcionamiento normal de un sistema al inundarlo con tráfico ilegítimo. Y dentro de este tipo de amenaza encontramos los Ataques DoS y los Ataques DDoS</p>
+                                </div>
+                                <div id="respuesta4Error" class="alert alert-danger" style="display: none;">
+                                    <h6 class="alert-heading mb-2">Respuesta Incorrecta</h6>
+                                    <p class="mb-1">La respuesta correcta es:</p>
+                                    <p class="mb-1">b) <i>Ataque DoS</i></p>
+                                    <p class="mb-1">Los ataques de Denegación de Servicio, son los intentos maliciosos de interrumpir el funcionamiento normal de un sistema al inundarlo con tráfico ilegítimo. Y dentro de este tipo de amenaza encontramos los Ataques DoS y los Ataques DDoS</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" id="enviarRespuestas">Enviar respuestas</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="assets/js/script.js"></script>        
+</body>
+
+</html>

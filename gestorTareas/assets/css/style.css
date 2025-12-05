@@ -1,0 +1,50 @@
+body {
+    font-family: "Open Sans", sans-serif;
+    margin: 0;
+    padding: 0;
+    color: white;
+    background-image: url('../img/loop.gif'); /* Ruta de la imagen de fondo */
+    background-size: cover; /* Ajusta el tamaño */
+    background-repeat: no-repeat; /* Evita que se repita */
+    background-position: center; /* Centra el fondo */
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+    font-size: 40px
+}
+
+.container form {
+    size: 40px;
+}
+
+.container p {
+    font-size: 20px;
+}
+
+input,
+textarea,
+select {
+  font-size: 1.5rem;       /* Agranda el texto */
+  width: 25%;             /* Ocupa todo el ancho disponible */
+  box-sizing: border-box;  /* Evita que el padding rompa el layout */
+}
+
+button {
+  font-size: 1.0rem;       /* Agranda el texto del botón */
+  padding: 12px 20px;      /* Agranda el área clickeable */
+  border-radius: 5px;      /* Bordes más suaves */
+  cursor: pointer;         /* Cambia el cursor al pasar por encima */
+}
+
+#boton-eliminar {
+    background-color: rgb(233, 59, 59);
+    color: white;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
