@@ -1,0 +1,17 @@
+<nav>
+    <ul>
+        <li><a href="/videojuegos"><strong>GameStore</strong></a></li>
+        <li><a href="/videojuegos">Catalogo</a></li>
+        {{#if usuario}}
+            {{#if (eq usuario.rol 'admin')}}
+            <li><a href="/videojuegos/nuevo">Agregar Juego</a></li>
+            {{/if}}
+            <li><a href="/compras/mis-compras">Mis Compras</a></li>
+            <li style="margin-left: auto;">Hola, {{usuario.nombre}}</li>
+            <li><a href="/auth/logout">Cerrar Sesion</a></li>
+        {{else}}
+            <li style="margin-left: auto;"><a href="/auth/login">Iniciar Sesion</a></li>
+            <li><a href="/auth/register">Registrarse</a></li>
+        {{/if}}
+    </ul>
+</nav>

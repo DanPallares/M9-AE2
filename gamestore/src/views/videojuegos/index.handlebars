@@ -1,0 +1,25 @@
+<h1>Catálogo de Videojuegos</h1>
+
+{{#if usuario}}
+{{#if (eq usuario.rol 'admin')}}
+<p><a href="/videojuegos/nuevo" class="btn">+ Agregar Nuevo Videojuego</a></p>
+{{/if}}
+{{/if}}
+
+<div class="grid">
+    {{#each videojuegos}}
+    <div class="card">
+        <img src="{{imagen}}" alt="{{titulo}}">
+        <div class="card-body">
+            <h3 class="card-title">{{titulo}}</h3>
+            <p><strong>Género:</strong> {{genero}}</p>
+            <p><strong>Plataforma:</strong> {{plataforma}}</p>
+            <p class="price">${{precio}}</p>
+            <p><strong>Stock:</strong> {{stock}} unidades</p>
+            <a href="/videojuegos/{{id}}" class="btn">Ver Detalles</a>
+        </div>
+    </div>
+    {{else}}
+    <p>No hay videojuegos disponibles.</p>
+    {{/each}}
+</div>

@@ -1,0 +1,26 @@
+<h1>Registro</h1>
+
+{{#if error}}
+<div class="alert alert-error">{{error}}</div>
+{{/if}}
+
+<form action="/auth/register" method="POST" style="max-width: 400px;">
+    <div class="form-group">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" required>
+    </div>
+    
+    <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+    </div>
+    
+    <div class="form-group">
+        <label for="password">Contrasena (minimo 6 caracteres)</label>
+        <input type="password" id="password" name="password" required minlength="6">
+    </div>
+    
+    <button type="submit" class="btn">Registrarse</button>
+</form>
+
+<p style="margin-top: 1rem;">Ya tienes cuenta? <a href="/auth/login">Inicia sesion aqui</a></p>

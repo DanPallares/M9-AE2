@@ -1,0 +1,11 @@
+HTTP/1.1 302 Found
+X-Powered-By: Express
+Location: /compras/mis-compras
+Vary: Accept
+Content-Type: text/plain; charset=utf-8
+Content-Length: 42
+Date: Mon, 08 Dec 2025 17:01:25 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+Found. Redirecting to /compras/mis-compras

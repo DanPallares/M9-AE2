@@ -1,0 +1,21 @@
+<h1>Iniciar Sesion</h1>
+
+{{#if error}}
+<div class="alert alert-error">{{error}}</div>
+{{/if}}
+
+<form action="/auth/login" method="POST" style="max-width: 400px;">
+    <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+    </div>
+    
+    <div class="form-group">
+        <label for="password">Contrasena</label>
+        <input type="password" id="password" name="password" required>
+    </div>
+    
+    <button type="submit" class="btn">Iniciar Sesion</button>
+</form>
+
+<p style="margin-top: 1rem;">No tienes cuenta? <a href="/auth/register">Registrate aqui</a></p>

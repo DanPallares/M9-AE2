@@ -1,0 +1,45 @@
+<h1>{{title}}</h1>
+
+{{#if error}}
+<div class="alert alert-error">{{error}}</div>
+{{/if}}
+
+<form action="{{action}}" method="{{method}}" style="max-width: 600px;">
+    <div class="form-group">
+        <label for="titulo">Título *</label>
+        <input type="text" id="titulo" name="titulo" value="{{videojuego.titulo}}" required>
+    </div>
+    
+    <div class="form-group">
+        <label for="genero">Género *</label>
+        <input type="text" id="genero" name="genero" value="{{videojuego.genero}}" required placeholder="Ej: Aventura, RPG, Acción">
+    </div>
+    
+    <div class="form-group">
+        <label for="plataforma">Plataforma *</label>
+        <input type="text" id="plataforma" name="plataforma" value="{{videojuego.plataforma}}" required placeholder="Ej: PC, PlayStation 5, Switch">
+    </div>
+    
+    <div class="form-group">
+        <label for="precio">Precio *</label>
+        <input type="number" step="0.01" id="precio" name="precio" value="{{videojuego.precio}}" required>
+    </div>
+    
+    <div class="form-group">
+        <label for="stock">Stock *</label>
+        <input type="number" id="stock" name="stock" value="{{videojuego.stock}}" required>
+    </div>
+    
+    <div class="form-group">
+        <label for="descripcion">Descripción</label>
+        <textarea id="descripcion" name="descripcion" rows="4">{{videojuego.descripcion}}</textarea>
+    </div>
+    
+    <div class="form-group">
+        <label for="imagen">URL de Imagen</label>
+        <input type="url" id="imagen" name="imagen" value="{{videojuego.imagen}}" placeholder="https://ejemplo.com/imagen.jpg">
+    </div>
+    
+    <button type="submit" class="btn">Guardar</button>
+    <a href="/videojuegos" class="btn" style="background: #6c757d;">Cancelar</a>
+</form>
